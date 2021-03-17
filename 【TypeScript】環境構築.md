@@ -8,7 +8,7 @@
     
     npx tsc
 ```
-npxはローカルのnpmパッケージを実行するコマンドみたい。
+npxはローカルのnpmパッケージを実行するコマンドみたい。  
 詳細はこちらに書いてある。[「npx」でローカルパッケージを手軽に実行しよう](https://qiita.com/tonkotsuboy_com/items/8227f5993769c3df533d)
 
 ## ビルドしてみる
@@ -26,6 +26,7 @@ npxはローカルのnpmパッケージを実行するコマンドみたい。
 
 HTMLとTypeScriptを書く。
 
+HTML:
 ```index.HTML
 <!DOCTYPE html>
 <html>
@@ -39,7 +40,7 @@ HTMLとTypeScriptを書く。
   </body>
 </html>
 ```
-
+TypeScript:
 ```app.ts
 namespace module1 {
     export class foo { }
@@ -131,6 +132,12 @@ gulpfileを作って、ファイル更新時にブラウザが自動更新され
     // gulpfile.jsで使用するパッケージをインストール
     npm install del browser-sync -s
 ```
+
+gulpコマンドで実行して、ファイル変更時に自動反映されるか確認する。
+```
+    gulp
+```
+
 
 ## 参考リンク
 * [TypeScript超入門：とりあえず動く環境を作る](https://qiita.com/ringtail003/items/40c7e74b72ce5a371c46)
