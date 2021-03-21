@@ -9,3 +9,6 @@ Amazon で取り扱っている商品の情報や関連するコンテンツ・�
 
 # どれにする？
 この中では、Googleは英語で情報が少なめ、Amazonは審査が厳しいので、楽天を使用する。
+
+# 使い方は以下のURL参照
+https://usortblog.com/rakuten-books-api-shortcode/
