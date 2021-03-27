@@ -1,4 +1,4 @@
-Pythonの開発環境はSpyderなどが標準でついているが、クライアント側との連携を考慮してVSCodeで開発できるようにします。
+Pythonの開発環境はSpyderなどが標準でついていますが、クライアント側との連携を考慮してVSCodeで開発できるようにします。  
 VSCodeが無い場合は、下記リンクからインストールしてください。
 * [インストール手順（Windows版）](https://qiita.com/psychoroid/items/7d85ae6bade4a67aedb1)
 * [インストーラの入手場所](https://code.visualstudio.com/)
@@ -23,7 +23,7 @@ pip install flask
 
 # 動作確認
 
-app.pyを作成し、最小構成で起動確認します。 
+app.pyを作成し、最小構成で起動確認します。   
 （起動ファイル名は環境変数「FLASK_APP」により指定されているようです。） 
 ```app.py
 from flask import Flask
